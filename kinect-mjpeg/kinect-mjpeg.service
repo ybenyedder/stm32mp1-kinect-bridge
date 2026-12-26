@@ -1,0 +1,14 @@
+[Unit]
+Description=Kinect v1 (Xbox 360) RGB + 3D Depth MJPEG Server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+Environment=KINECT_PORT=8018
+ExecStart=/usr/local/bin/kinect-mjpeg
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

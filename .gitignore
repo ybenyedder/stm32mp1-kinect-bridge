@@ -1,0 +1,18 @@
+# Build outputs & vendored third-party sources fetched by build-arm.sh
+build/
+third_party/
+kinect-mjpeg/build/
+kinect-mjpeg/third_party/
+kinect-mjpeg/kinect-mjpeg
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# OS / editors / secrets
+.DS_Store
+*.swp
+.env
+*.local
